@@ -14,7 +14,14 @@ test("should do something", { tag: ["@smoke"] }, async ({ page }) => {
 
 });
 test.only("should demo locators", async ({ page }) => {
-      console.log("This is my second test")
 
+
+      await page.goto('https://katalon-demo-cura.herokuapp.com/');
+      let Appointment=  page.getByRole('link', { name: 'Make Appointment' })
+
+       await Appointment.click();
+      await expect(page.getByText('Please login to make')).toBeVisible();
+      
+ page.getByRole('heading', { name: 'We Care About Your Health' })
 });
   
