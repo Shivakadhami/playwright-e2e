@@ -19,7 +19,7 @@ test('test', async ({ page }) => {
   //date picker
   await page.locator('span').click();
   await page.getByRole('cell', { name: '20' }).click();
-  //comment s bbox 
+  //comment s
   await page.getByRole('textbox', { name: 'Comment' }).click();
   await page.getByRole('textbox', { name: 'Comment' }).fill('this is multiline comments please add more line here you have any feedback please write here');
   await page.getByRole('button', { name: 'Book Appointment' }).click();

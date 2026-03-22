@@ -6,7 +6,7 @@
   "scripts": {
     "demo": "npx playwright test tests/demo/ mytest.spec.ts --headed",
     "login": "npx playwright tests/funtional/login.spec.ts --headed",
-   "make": "npx playwright tests/funtional/make.spec.ts ",
+    "make": "npx playwright tests/funtional/make.spec.ts ",
     "multi-window": "npx playwright test tests/funtional/multi.window.spec.ts --headed"
   },
   "keywords": [],
